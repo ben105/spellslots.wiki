@@ -1,13 +1,20 @@
-# FEATURES
-## Implement Custom Collection View Cell
-* Touches to the cells are registered
-* Delegate hooked up to let the view controller know there's a change in cell state
-* View controller sets the number of cells as filled
+# Basic Features
+## Adding a new row
+* Touch the edit button on the navigation bar.
+* A new "add row" button will appear on the screen, touch this button to add a new row.
 
-## Implement row data
-* Row data may consist of row title, number of slots, and number of slots filled
-* Row data may be saved in the user preferences, for persistent memory
+## Edit a row's title
+* Touch the edit button on the navigation bar.
+* Touch the title of a row, which will bring up the keyboard and put the title in edit mode.
 
-## Customizable row data
-* User can add or remove rows
-* Edit button accessible somewhere
+## Add/remove slots from a row
+* Touch the edit button on the navigation bar.
+* Tap on the circle with a plus button to add a slot.
+* You can tap on any other circle in the row to bring the number of slots back.
+
+## Remove an entire row
+* Touch and hold on a row.
+* With the following prompt, tap yes.
+
+## Persistent data
+* Row data will persist when the app is not running.
