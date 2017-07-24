@@ -1,4 +1,4 @@
-# TO DO
+# FEATURES
 ## Implement Custom Collection View Cell
 * Touches to the cells are registered
 * Delegate hooked up to let the view controller know there's a change in cell state
